@@ -911,6 +911,10 @@
 		{
 			"name": "Heatvent",
 			"location": "https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/repository.json"
+		},
+		{
+			"name": "TheMaster",
+			"location": "https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/packages/repository.json"
   		}
 	],
 	"hpm": {

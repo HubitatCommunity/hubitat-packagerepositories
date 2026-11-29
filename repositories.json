@@ -915,6 +915,10 @@
 		{
 			"name": "TheMaster",
 			"location": "https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/packages/repository.json"
+  		},
+		{
+			"name": "mluckolson",
+			"location": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/repository.json"
   		}
 	],
 	"hpm": {

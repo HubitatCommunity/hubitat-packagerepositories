@@ -919,6 +919,10 @@
 		{
 			"name": "mluckolson",
 			"location": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/repository.json"
+  		},
+		{
+			"name": "Rasmus Christiansen",
+			"location": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
   		}
 	],
 	"hpm": {

@@ -923,7 +923,11 @@
 		{
 			"name": "Rasmus Christiansen",
 			"location": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
-  		}
+  		},
+		{
+			"name": "mateomanzari",
+			"location": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/repository.json"
+		}
 	],
 	"hpm": {
 		"location": "https://raw.githubusercontent.com/HubitatCommunity/hubitatpackagemanager/main/packageManifest.json"

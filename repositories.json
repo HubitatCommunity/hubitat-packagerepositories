@@ -927,7 +927,11 @@
 		{
 			"name": "mateomanzari",
 			"location": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/repository.json"
-  		}
+  		},
+		{
+			"name": "Jeremy Coates",
+			"location": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json"
+		}
 	],
 	"hpm": {
 		"location": "https://raw.githubusercontent.com/HubitatCommunity/hubitatpackagemanager/main/packageManifest.json"

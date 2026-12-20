@@ -931,7 +931,11 @@
 		{
 			"name": "Jeremy Coates",
 			"location": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json"
-  		}
+  		},
+        {
+            "name": "shadowjig",
+            "location": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/repository.json"
+        }
 	],
 	"hpm": {
 		"location": "https://raw.githubusercontent.com/HubitatCommunity/hubitatpackagemanager/main/packageManifest.json"

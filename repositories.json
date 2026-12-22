@@ -913,7 +913,7 @@
 			"location": "https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/repository.json"
 		},
 		
-		{ "name": "offtohavasu", "location": "https://raw.githubusercontent.com/offtohavasu/Hubitat-Home-Dashboard---Core/main/repository.json" },
+		{ "name": "offtohavasu", "location": "https://raw.githubusercontent.com/offtohavasu/hubitat-packages/main/repository.json" },
 		
 		{
 			"name": "TheMaster",

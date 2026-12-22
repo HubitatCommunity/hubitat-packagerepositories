@@ -935,7 +935,11 @@
   		{
 			"name": "shadowjig",
 			"location": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/repository.json"
-  		}
+  		},
+		{
+			"name": "kwon2288",
+			"location": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json"
+		}
 	],
 	"hpm": {
 		"location": "https://raw.githubusercontent.com/HubitatCommunity/hubitatpackagemanager/main/packageManifest.json"

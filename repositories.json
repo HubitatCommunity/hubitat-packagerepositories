@@ -939,7 +939,11 @@
 		{
 			"name": "kwon2288",
 			"location": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json"
-  		}
+  		},
+		{
+			"name": "Goug Labs",
+			"location": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json"
+		}
 	],
 	"hpm": {
 		"location": "https://raw.githubusercontent.com/HubitatCommunity/hubitatpackagemanager/main/packageManifest.json"

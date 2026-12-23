@@ -733,11 +733,11 @@
 			"location": "https://raw.githubusercontent.com/truittchris/hubitat-hpm/main/repository.json"
 		},
 		{
-    			"name": "signal15",
-    			"location": "https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/repository.json"
+  			"name": "signal15",
+  			"location": "https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/repository.json"
 		},
 		{
- 			"name": "jlupien",
+			"name": "jlupien",
 			"location": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json"
 		},
 		{
@@ -769,8 +769,8 @@
 			"location": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
 		},
 		{
- 			"name": "Haven",
-  			"location": "https://raw.githubusercontent.com/h4ven88/hestia-dashboard/main/repository.json"
+			"name": "Haven",
+			"location": "https://raw.githubusercontent.com/h4ven88/hestia-dashboard/main/repository.json"
 		},
 		{
 			"name": "brossow",
@@ -881,21 +881,21 @@
 			"location": "https://raw.githubusercontent.com/WBEVAN/TESmartController/main/hubitat/repository.json"
 		},
 		{
-  			"name": "velkovb Hubitat Drivers",
-  			"location": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json"
-  		},
+			"name": "velkovb Hubitat Drivers",
+			"location": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json"
+		},
 		{
 			"name": "Ricardo Nogueira Garcia",
 			"location": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json"
-  		},
+		},
 		{
 			"name": "Chris Busch",
 			"location": "https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/repository.json"
- 		},
+		},
 		{
 			"name": "youzer-name",
 			"location": "https://raw.githubusercontent.com/youzer-name/Hubitat-Wiz_Dual_Zone/main/repository.json"
-  		},
+		},
 		{
 			"name": "Rob Cummings",
 			"location": "https://raw.githubusercontent.com/cummingsrob/hubitat-weather-watcher/main/repository.json"
@@ -903,11 +903,11 @@
 		{
 			"name": "howarddavidp", 
 			"location": "https://raw.githubusercontent.com/howarddavidp/hubitat-sifely-wifi-lock/main/repository.json"
-  		},
+		},
 		{
 			"name": "Tobey Ljungberg", 
 			"location": "https://raw.githubusercontent.com/tobeyljungberg/HPM/main/repository.json"
-  		},
+		},
 		{
 			"name": "Heatvent",
 			"location": "https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/repository.json"
@@ -915,31 +915,35 @@
 		{
 			"name": "TheMaster",
 			"location": "https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/packages/repository.json"
-  		},
+		},
 		{
 			"name": "mluckolson",
 			"location": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/repository.json"
-  		},
+		},
 		{
 			"name": "Rasmus Christiansen",
 			"location": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
-  		},
+		},
 		{
 			"name": "mateomanzari",
 			"location": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/repository.json"
-  		},
+		},
 		{
 			"name": "Jeremy Coates",
 			"location": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json"
-  		},
-  		{
+		},
+		{
 			"name": "shadowjig",
 			"location": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/repository.json"
-  		},
+		},
 		{
 			"name": "kwon2288",
 			"location": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json"
-  		}
+ 		},
+		{
+			"name": "Goug Labs",
+			"location": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json"
+		}
 	],
 	"hpm": {
 		"location": "https://raw.githubusercontent.com/HubitatCommunity/hubitatpackagemanager/main/packageManifest.json"

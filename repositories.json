@@ -943,6 +943,14 @@
 		{
 			"name": "Goug Labs",
 			"location": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json"
+		},
+		{
+  			"name": "SmartFilterPro",
+ 			"location": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/repository.json"
+ 		},
+		{
+			"name": "chrismartino",
+			"location": "https://raw.githubusercontent.com/chrismartino/hubitat/main/repository.json"
 		}
 	],
 	"hpm": {

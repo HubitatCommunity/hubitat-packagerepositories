@@ -951,6 +951,14 @@
 		{
 			"name": "chrismartino",
 			"location": "https://raw.githubusercontent.com/chrismartino/hubitat/main/repository.json"
+		},
+		{
+			"name": "rjl77",
+			"location": "https://raw.githubusercontent.com/rjl77/hubitat-roomba/main/drivers/roomba-rest980/repository.json"
+		},
+		{
+			"name": "offtohavasu", 
+			"location": "https://raw.githubusercontent.com/offtohavasu/hubitat-packages/main/repository.json"
 		}
 	],
 	"hpm": {

@@ -959,6 +959,10 @@
 		{
 			"name": "offtohavasu", 
 			"location": "https://raw.githubusercontent.com/offtohavasu/hubitat-packages/main/repository.json"
+		},
+		{
+			"name": "DaveLinger",
+			"location": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/repository.json"
 		}
 	],
 	"hpm": {

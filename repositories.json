@@ -959,6 +959,10 @@
 		{
 			"name": "offtohavasu", 
 			"location": "https://raw.githubusercontent.com/offtohavasu/hubitat-packages/main/repository.json"
+		},
+		{
+			"name": "webpty",
+			"location": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/repository.json"
 		}
 	],
 	"hpm": {
